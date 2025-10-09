@@ -1,0 +1,37 @@
+
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  username: tiagosantos
+  password: leagueof1
+
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+
+
+development:
+  <<: *default
+  database: encurta_link_development
+
+
+test:
+  <<: *default
+  database: encurta_link_test
+
+production:
+  primary: &primary_production
+    <<: *default
+    database: encurta_link_production
+    username: encurta_link
+    password: <%= ENV["ENCURTA_LINK_DATABASE_PASSWORD"] %>
+  cache:
+    <<: *primary_production
+    database: encurta_link_production_cache
+    migrations_paths: db/cache_migrate
+  queue:
+    <<: *primary_production
+    database: encurta_link_production_queue
+    migrations_paths: db/queue_migrate
+  cable:
+    <<: *primary_production
+    database: encurta_link_production_cable
+    migrations_paths: db/cable_migrate

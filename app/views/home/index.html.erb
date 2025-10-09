@@ -1,0 +1,20 @@
+<div class="min-h-screen w-full py-10 px-4">
+  <div class="flex flex-col space-y-8 h-full w-full justify-center items-center">
+    <div class="max-w-3xl mx-auto text-center">
+      <h1 class="text-4xl font-bold text-gray-800 mb-4">EncurtaLink</h1>
+      <p class="text-gray-600 mb-6">Transforme URLs longas em links curtos, gerencie tudo pela sua conta.</p>
+
+      <% if current_user %>
+        <div class="space-x-3">
+          <%= link_to "Novo link", new_link_path, class: "inline-block bg-indigo-600 text-white px-6 py-3 rounded-lg" %>
+          <%= link_to "Meus links", links_path, class: "inline-block border px-6 py-3 rounded-lg" %>
+        </div>
+      <% else %>
+        <div class="space-x-3">
+          <%= link_to "Entrar", login_path, class: "inline-block bg-indigo-600 text-white px-6 py-3 rounded-lg" %>
+          <%= link_to "Cadastrar", signup_path, class: "inline-block border px-6 py-3 rounded-lg" %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</div>

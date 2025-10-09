@@ -1,0 +1,39 @@
+<div class="min-h-screen w-full py-10 px-4" style="background-color: #000020;">
+  <div class="flex flex-col space-y-8 h-full w-full justify-center items-center">
+    <div class="flex flex-col sm:flex-row justify-between items-center mb-8 w-full max-w-5xl">
+      <h1 class="text-4xl font-extrabold text-white mb-4 sm:mb-0">Meus Links</h1>
+      <%= link_to "➕ Novo link", new_link_path, class: "bg-blue-900 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-800 transition font-semibold" %>
+    </div>
+
+    <div class="space-y-6 w-full max-w-5xl">
+      <% @links.each do |link| %>
+        <div class="bg-[#0a0a2a] p-6 rounded-xl shadow-lg border border-blue-900 w-full">
+          <h2 class="text-2xl font-bold text-blue-200"><%= link.title.presence || "Sem título" %></h2>
+
+          <p class="mt-3">
+            <span class="font-semibold text-blue-300">Original:</span>
+            <%= link_to link.original_url, link.original_url, target: "_blank", class: "text-blue-400 hover:underline break-all" %>
+          </p>
+
+          <p class="mt-2">
+            <span class="font-semibold text-blue-300">Curto:</span>
+            <%= link_to short_link_for(link), short_link_for(link), target: "_blank", class: "text-green-400 hover:underline break-all" %>
+          </p>
+
+          <div class="mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between text-sm text-blue-300 gap-2">
+            <span class="flex items-center gap-1">👀 <%= link.visits %> visitas</span>
+            <div class="flex gap-4">
+              <%= link_to "Ver", link_path(link), class: "text-blue-400 hover:text-blue-200 font-medium transition" %>
+              <%= link_to "Editar", edit_link_path(link), class: "text-blue-400 hover:text-blue-200 font-medium transition" %>
+              <%= link_to "Apagar", link_path(link), data: { turbo_method: :delete, turbo_confirm: "Tem certeza?" }, class: "text-red-500 hover:text-red-400 font-medium transition" %>
+            </div>
+          </div>
+        </div>
+      <% end %>
+
+      <% if @links.empty? %>
+        <p class="text-blue-300 italic text-center text-lg">Você ainda não criou nenhum link ✨</p>
+      <% end %>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+<div class="max-w-2xl mx-auto bg-white p-6 rounded-lg shadow">
+  <h2 class="text-xl font-semibold mb-2"><%= @link.title.presence || "Link" %></h2>
+
+  <p class="text-sm text-gray-500 mb-2"><strong>Curto:</strong> <%= link_to @link.short_url(request.base_url), short_url(@link.slug), target: "_blank" %></p>
+  <p class="text-sm text-gray-500 mb-2"><strong>Original:</strong> <%= link_to @link.original_url, @link.original_url, target: "_blank" %></p>
+  <p class="text-sm text-gray-500 mb-4"><strong>Visitas:</strong> <%= @link.visits %></p>
+
+  <div class="flex space-x-2">
+    <%= link_to "Editar", edit_link_path(@link), class: "px-4 py-2 border rounded" %>
+    <%= link_to "Voltar", links_path, class: "px-4 py-2 border rounded" %>
+  </div>
+</div>
