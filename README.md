@@ -97,16 +97,20 @@ A autenticação foi feita manualmente, sem uso de gems externas como Devise. O 
 ## Telas da aplicação
 
 ### Tela de Login
-![Tela de Login](c:/Users/Tiago/Pictures/pag-04.png)
+
+<img width="1902" height="913" alt="pag-04" src="https://github.com/user-attachments/assets/bc2355ea-de5c-4286-83ff-a9e247db9ab7" />
 
 ### Tela Principal (Meus Links)
-![Tela Principal](c:/Users/Tiago/Pictures/pag-01.png)
+
+<img width="1896" height="917" alt="pag-01" src="https://github.com/user-attachments/assets/f9823de7-9546-427a-9018-031bbb454fac" />
 
 ### Tela de Novo Link
-![Tela de Novo Link](c:/Users/Tiago/Pictures/pag-02.png)
+
+<img width="1897" height="914" alt="pag-02" src="https://github.com/user-attachments/assets/622a9127-07be-4687-98d9-fa5a876efd08" />
 
 ### Tela de Visualizar/Editar Link
-![Tela de Visualizar/Editar Link](c:/Users/Tiago/Pictures/pag-03.png)
+
+<img width="1900" height="916" alt="pag-03" src="https://github.com/user-attachments/assets/8141bda0-2a3c-41db-9ded-dbc82c178d69" />
 
 ## Observações
 
