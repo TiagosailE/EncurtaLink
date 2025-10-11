@@ -122,6 +122,8 @@ A autenticação foi feita manualmente, sem uso de gems externas como Devise. O 
 
 ## Video funcional:
 
+https://github.com/user-attachments/assets/d47cbe7f-6b39-40d8-b8a6-ac4d8cfde237
 
-https://github.com/user-attachments/assets/70807467-e2a9-4448-b2f1-526c6306b2b0
+
+
 
