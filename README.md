@@ -120,3 +120,8 @@ A autenticação foi feita manualmente, sem uso de gems externas como Devise. O 
 
 ---
 
+## Video funcional:
+
+
+https://github.com/user-attachments/assets/70807467-e2a9-4448-b2f1-526c6306b2b0
+
